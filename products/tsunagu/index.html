@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>名刺の写真をスプレッドシートの顧客リストに｜Tsunagu</title>
-<meta name="description" content="展示会や交流会でもらった名刺を、写真からまとめてAIで読み取り、Google スプレッドシートの顧客リストに追加するアドオン。名刺の読み取りは毎月10枚まで無料。インボイス登録番号の形式チェック・入金消込も無料です。">
+<meta name="description" content="展示会や交流会でもらった名刺を、写真からまとめてAIで読み取り、Google スプレッドシートの顧客リストに追加するアドオン。名刺の読み取りは毎月10枚まで無料。インボイス登録番号の確認（国税庁の公表サイトでの照会を含む）・入金消込も無料です。">
 <link rel="icon" href="/tsunagu/icon-128.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -43,7 +43,7 @@
 </style>
 <link rel="canonical" href="https://axirriadigital.com/tsunagu/">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Tsunagu","url":"https://axirriadigital.com/tsunagu/","applicationCategory":"BusinessApplication","operatingSystem":"Web（Google スプレッドシートのアドオン）","inLanguage":"ja","description":"名刺の写真をAIで読み取り、Google スプレッドシートの顧客リストに追加するアドオン。インボイス登録番号の形式チェック、入金消込、表記ゆれの整形も行えます。","installUrl":"https://workspace.google.com/marketplace/app/tsunagu/1029461036733","offers":[{"@type":"Offer","name":"無料","price":"0","priceCurrency":"JPY"},{"@type":"Offer","name":"ライト","price":"500","priceCurrency":"JPY"},{"@type":"Offer","name":"スタンダード","price":"1500","priceCurrency":"JPY"}],"publisher":{"@type":"Organization","name":"AXIRRIA DIGITAL VIETNAM LIMITED COMPANY","url":"https://axirriadigital.com/"}}
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Tsunagu","url":"https://axirriadigital.com/tsunagu/","applicationCategory":"BusinessApplication","operatingSystem":"Web（Google スプレッドシートのアドオン）","inLanguage":"ja","description":"名刺の写真をAIで読み取り、Google スプレッドシートの顧客リストに追加するアドオン。インボイス登録番号の確認（国税庁の公表サイトでの照会を含む）、入金消込、表記ゆれの整形も行えます。","installUrl":"https://workspace.google.com/marketplace/app/tsunagu/1029461036733","offers":[{"@type":"Offer","name":"無料","price":"0","priceCurrency":"JPY"},{"@type":"Offer","name":"ライト","price":"500","priceCurrency":"JPY"},{"@type":"Offer","name":"スタンダード","price":"1500","priceCurrency":"JPY"}],"publisher":{"@type":"Organization","name":"AXIRRIA DIGITAL VIETNAM LIMITED COMPANY","url":"https://axirriadigital.com/"}}
 </script>
 </head>
 <body>
@@ -57,7 +57,7 @@
 <table>
 <tr><th style="width:28%">名刺の読み取り</th><td>名刺の写真（複数枚・ZIP・iPhone の HEIC も可）から、会社名・氏名・部署・役職・メール・電話・住所などを AI が読み取ります。読み取った内容は画像と並べて確認してから「顧客リスト」に追加します。すでにある会社・人は「重複」として知らせます。</td></tr>
 <tr><th>誤植の補正</th><td>地名のローマ字表記やメールアドレスと食い違う社名など、一般的な表記と違う箇所は自動で直し、どこを・なぜ直したかを表示します。「元に戻す」を押せば印刷どおりに戻せます。メール・電話番号・URL・人名は自動で変更しません。</td></tr>
-<tr><th>インボイス確認</th><td>顧客リストの登録番号（T＋13桁）の形式とチェックディジットを確認し、全角・小文字・桁数の誤りを見つけます。</td></tr>
+<tr><th>インボイス確認</th><td>顧客リストの登録番号（T＋13桁）の形式とチェックディジットを確認し、全角・小文字・桁数の誤りを見つけます。「国税庁で確認」を押すと、国税庁の公表サイト（適格請求書発行事業者公表システムWeb-API）で登録の有無・名称・登録年月日を確認できます。</td></tr>
 <tr><th>入金消込</th><td>銀行の入出金明細（CSV）を貼り付けると、半角カナの振込名義でも請求一覧の請求先と照合し、消込済み・金額差異・該当なしを表示します。</td></tr>
 <tr><th>データ整形</th><td>「（株）」と「株式会社」、全角数字、電話番号の形式などの表記ゆれを、変更前と変更後を見比べてから一括で整えます。</td></tr>
 </table>
